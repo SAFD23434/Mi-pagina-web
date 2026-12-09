@@ -1,0 +1,22 @@
+.padre{
+    background-color: orange;
+    padding: 40px;
+    max-width: 1000px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.hijo{
+    border: 6px solid red;
+    border-radius: 25px;
+    padding: 15px;
+    background-color: palegreen;
+    text-align: justify;
+    flex: 1 1 150px;
+}
+.marco{
+    border: 5px solid black;
+    max-width: 200px;
+}
